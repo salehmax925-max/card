@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saleh Ghannmah</title>
+<meta name="description" content="AI Engineer at Alpha Pro MENA. Save my contact or message me.">
+<meta property="og:title" content="Saleh Ghannmah">
+<meta property="og:description" content="AI Engineer at Alpha Pro MENA">
+<meta property="og:image" content="https://salehmax925-max.github.io/card/IMG_4472.jpeg">
+<meta name="theme-color" content="#1b191c">
+<script>
+/* ------------------------------------------------------------------
+   Edit only this block. Leave a field as "" and it disappears.
+------------------------------------------------------------------- */
+const me = {
+  first:     "Saleh",
+  last:      "Ghannmah",
+  title:     "AI Engineer",
+  company:   "Alpha Pro MENA",
+  mobile:    "+962 78 512 0027",
+  whatsapp:  "+962 78 512 0027",
+  email:     "saleh@alphapromena.com",
+  personal:  "salehmax925@gmail.com",
+  linkedin:  "https://www.linkedin.com/in/saleh-ghannma-68aa62305",
+  instagram: "https://www.instagram.com/smg_o4",
+  photo:     "IMG_4472.jpeg"
+};
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1333'/%3E%3Cpath d='M21 11c-1-2-3-3-5-3-3 0-5 1.5-5 4s2 3.5 5 4 5 1.5 5 4-2 4-5 4c-2 0-4-1-5-3' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{--wine:#8c1333;--ink:#1b191c;--soft:#f7e6ea;--mute:#6d5a60}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--ink);color:var(--ink);color-scheme:light;font:400 16px/1.45 Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{min-height:100%;max-width:480px;margin:auto;background:#fff;display:grid;grid-template-rows:minmax(400px,1fr) auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+header{position:relative;overflow:hidden;background:var(--ink);color:#fff;display:flex;align-items:flex-end;padding:0 24px 24px}
+header svg{position:absolute;inset:0;width:100%;height:100%}
+header::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(27,25,28,.82) 55%,var(--ink))}
+header div{position:relative;z-index:1}
+h1{margin:0;font-size:clamp(36px,11vw,46px);line-height:1;font-weight:800;font-stretch:115%;letter-spacing:-.02em}
+header p{margin:8px 0 0;font-size:17px;font-weight:500}
+
+section{padding:20px 24px max(22px,env(safe-area-inset-bottom))}
+#save{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:14px;background:var(--wine);color:#fff;font-weight:700;font-size:18px;transition:transform .12s}
+#save:active,nav a:active i{transform:scale(.96)}
+nav{display:flex;justify-content:space-between;gap:8px;margin:20px 0 18px}
+nav a{flex:1;display:grid;justify-items:center;gap:7px;font-size:14px;font-weight:600}
+nav i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--c);transition:transform .12s}
+nav svg{width:30px;height:30px;fill:#fff}
+dl{margin:0;border-top:1px solid var(--soft);padding-top:14px;display:grid;gap:6px;font-size:15px}
+dl a{display:flex;justify-content:space-between;gap:16px;min-height:28px;align-items:center}
+dt{color:var(--mute);flex:none}dd{margin:0;font-weight:600;overflow-wrap:anywhere;text-align:right}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <svg viewBox="165 250 800 960" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Portrait"><image id="pic" href="IMG_4472.jpeg" width="1066" height="1600"/></svg>
+  <div><h1 id="name">Saleh Ghannmah</h1><p id="role">AI Engineer, Alpha Pro MENA</p></div>
+</header>
+<section>
+  <a id="save" href="#">Save my contact</a>
+  <nav id="apps" aria-label="Get in touch"></nav>
+  <dl id="info"></dl>
+</section>
+</main>
+<!-- Brand icons: Font Awesome Free 6.7.2 by @fontawesome, https://fontawesome.com/license/free (CC BY 4.0) -->
+<script>
+{
+const $ = id => document.getElementById(id);
+const digits = s => s.replace(/[^\d+]/g, "");
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+$("name").textContent = `${me.first} ${me.last}`;
+$("role").textContent = [me.title, me.company].filter(Boolean).join(", ");
+
+const icons = {
+  whatsapp:  ["0 0 448 512", "M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"],
+  linkedin:  ["0 0 448 512", "M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"],
+  instagram: ["0 0 448 512", "M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"],
+  phone:     ["0 0 24 24", "M7 3h3l1.7 4.4-2.1 1.6a12.5 12.5 0 0 0 5.4 5.4l1.6-2.1L21 14v3a3 3 0 0 1-3.2 3A16.2 16.2 0 0 1 4 6.2A3 3 0 0 1 7 3z"]
+};
+const svg = ([box, d]) => {
+  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg"), p = document.createElementNS(ns, "path");
+  s.setAttribute("viewBox", box); s.setAttribute("aria-hidden", "true"); p.setAttribute("d", d); s.append(p); return s;
+};
+const apps = [
+  [me.whatsapp,  "WhatsApp",  "https://wa.me/" + me.whatsapp.replace(/\D/g, ""), icons.whatsapp,  "#25d366"],
+  [me.mobile,    "Call",      "tel:" + digits(me.mobile),                        icons.phone,     "#1b191c"],
+  [me.linkedin,  "LinkedIn",  me.linkedin,                                       icons.linkedin,  "#0a66c2"],
+  [me.instagram, "Instagram", me.instagram,                                      icons.instagram, "#d62976"]
+];
+for (const [on, label, href, icon, color] of apps) {
+  if (!on) continue;
+  const i = el("i", {}, svg(icon)); i.style.setProperty("--c", color);
+  $("apps").append(el("a", { href }, i, label));
+}
+for (const [on, label, href] of [[me.mobile, "Mobile", "tel:" + digits(me.mobile)], [me.email, "Work email", "mailto:" + me.email], [me.personal, "Personal email", "mailto:" + me.personal]])
+  if (on) $("info").append(el("a", { href }, el("dt", { textContent: label }), el("dd", { textContent: on })));
+
+/* The contact file is built from the block at the top, so it is always up to date. */
+const esc = s => s.replace(/([\\,;])/g, "\\$1");
+const fold = l => l.replace(/(.{74})(?=.)/g, "$1\r\n ");
+const card = face => [
+  "BEGIN:VCARD", "VERSION:3.0",
+  `N:${esc(me.last)};${esc(me.first)};;;`,
+  `FN:${esc(me.first + " " + me.last)}`,
+  me.company   && `ORG:${esc(me.company)}`,
+  me.title     && `TITLE:${esc(me.title)}`,
+  me.mobile    && `TEL;TYPE=CELL,VOICE:${digits(me.mobile)}`,
+  me.email     && `EMAIL;TYPE=INTERNET,WORK:${me.email}`,
+  me.personal  && `EMAIL;TYPE=INTERNET,HOME:${me.personal}`,
+  me.linkedin  && `URL:${me.linkedin}`,
+  me.instagram && `URL:${me.instagram}`,
+  face         && `PHOTO;ENCODING=b;TYPE=JPEG:${face}`,
+  "END:VCARD"
+].filter(Boolean).map(fold).join("\r\n") + "\r\n";
+const ready = face => { $("save").href = URL.createObjectURL(new Blob([card(face)], { type: "text/vcard;charset=utf-8" })); };
+ready("");
+$("save").download = `${me.first}-${me.last}.vcf`;
+
+/* Once the photo loads, a small square of the face goes into the contact too. */
+$("pic").setAttribute("href", me.photo);
+const img = new Image();
+img.onload = () => {
+  try {
+    const c = Object.assign(document.createElement("canvas"), { width: 270, height: 270 });
+    c.getContext("2d").drawImage(img, 430, 490, 270, 270, 0, 0, 270, 270);
+    ready(c.toDataURL("image/jpeg", .82).split(",")[1]);
+  } catch (e) {}
+};
+img.src = me.photo;
+}
+</script>
+</body>
+</html>
