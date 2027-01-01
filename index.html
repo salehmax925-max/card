@@ -8,7 +8,7 @@
 <meta property="og:title" content="Saleh Ghannmah">
 <meta property="og:description" content="AI Engineer at Alpha Pro MENA">
 <meta property="og:image" content="https://salehmax925-max.github.io/card/IMG_4472.jpeg">
-<meta name="theme-color" content="#1b191c">
+<meta name="theme-color" content="#121013">
 <script>
 /* ------------------------------------------------------------------
    Edit only this block. Leave a field as "" and it disappears.
@@ -18,6 +18,7 @@ const me = {
   last:      "Ghannmah",
   title:     "AI Engineer",
   company:   "Alpha Pro MENA",
+  tagline:   "Helping banks and enterprises across MENA trust their data and get it ready for AI.",
   mobile:    "+962 78 512 0027",
   whatsapp:  "+962 78 512 0027",
   email:     "saleh@alphapromena.com",
@@ -27,51 +28,139 @@ const me = {
   photo:     "IMG_4472.jpeg"
 };
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238c1333'/%3E%3Cpath d='M21 11c-1-2-3-3-5-3-3 0-5 1.5-5 4s2 3.5 5 4 5 1.5 5 4-2 4-5 4c-2 0-4-1-5-3' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121013'/%3E%3Cpath d='M21 11c-1-2-3-3-5-3-3 0-5 1.5-5 4s2 3.5 5 4 5 1.5 5 4-2 4-5 4c-2 0-4-1-5-3' fill='none' stroke='%23d9b76c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap">
 <style>
-:root{--wine:#8c1333;--ink:#1b191c;--soft:#f7e6ea;--mute:#6d5a60}
+:root{--ground:#121013;--panel:#1b181d;--line:#2e2930;--cream:#f5eee3;--gold:#d9b76c;--gold-2:#e2c27c;--mute:#a0968b}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}
-body{margin:0;background:var(--ink);color:var(--ink);color-scheme:light;font:400 16px/1.45 Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-main{min-height:100%;max-width:480px;margin:auto;background:#fff;display:grid;grid-template-rows:minmax(400px,1fr) auto}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+html{background:#0b090c}
+body{margin:0;background:#0b090c;color:var(--cream);color-scheme:dark;font:400 16px/1.45 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+main{max-width:430px;min-height:100vh;min-height:100svh;margin:auto;background:var(--ground)}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button{font:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 
-header{position:relative;overflow:hidden;background:var(--ink);color:#fff;display:flex;align-items:flex-end;padding:0 24px 24px}
-header svg{position:absolute;inset:0;width:100%;height:100%}
-header::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(27,25,28,.82) 55%,var(--ink))}
-header div{position:relative;z-index:1}
-h1{margin:0;font-size:clamp(36px,11vw,46px);line-height:1;font-weight:800;font-stretch:115%;letter-spacing:-.02em}
-header p{margin:8px 0 0;font-size:17px;font-weight:500}
+/* The framed portrait fills the first screen and leaves a strip for the buttons below to peek in. */
+.hero{position:relative;height:calc(100vh - 52px);height:calc(100svh - 52px);min-height:520px;max-height:800px;overflow:hidden;background:var(--ground)}
+.pic,.scrim,.glow{position:absolute;top:0;left:0;width:100%;height:100%}
+.pic{overflow:hidden;animation:fade .7s ease backwards}
+.kb{width:100%;height:100%;transform-origin:50% 36%;animation:kb 16s ease-in-out infinite alternate}
+.kb svg{display:block;width:100%;height:100%}
+.scrim{pointer-events:none;background:
+  linear-gradient(90deg,rgba(18,16,19,.92) 0,rgba(18,16,19,.7) 12px,rgba(18,16,19,0) 38px),
+  linear-gradient(270deg,rgba(18,16,19,.92) 0,rgba(18,16,19,.7) 12px,rgba(18,16,19,0) 38px),
+  linear-gradient(180deg,rgba(18,16,19,.38) 0,rgba(18,16,19,0) 70px),
+  linear-gradient(0deg,#121013 0,rgba(18,16,19,.96) 98px,rgba(18,16,19,.84) 190px,rgba(18,16,19,.62) 246px,rgba(18,16,19,.28) 300px,rgba(18,16,19,0) 350px)}
+.frame{position:absolute;top:10px;left:10px;right:10px;bottom:10px;border:1.5px solid rgba(217,183,108,.7);border-radius:26px;pointer-events:none}
+/* A light that travels round the gold frame: a turning beam, seen only through a soft ring that sits on the frame line. */
+.glow{display:none}
+@supports (--a:0) and ((-webkit-mask-image:linear-gradient(#000,#000)) or (mask-image:linear-gradient(#000,#000))){
+.glow{display:block;overflow:hidden;pointer-events:none;
+  --s:rgba(0,0,0,0) 2px,rgba(0,0,0,.35) 8px,#000 10.75px,rgba(0,0,0,.35) 13.5px,rgba(0,0,0,0) 19.5px;
+  --c:rgba(0,0,0,0) 16.5px,rgba(0,0,0,.35) 22.5px,#000 25.25px,rgba(0,0,0,.35) 28px,rgba(0,0,0,0) 34px;
+  --m:linear-gradient(90deg,var(--s)) 0 36px/20px calc(100% - 72px) no-repeat,
+      linear-gradient(270deg,var(--s)) 100% 36px/20px calc(100% - 72px) no-repeat,
+      linear-gradient(180deg,var(--s)) 36px 0/calc(100% - 72px) 20px no-repeat,
+      linear-gradient(0deg,var(--s)) 36px 100%/calc(100% - 72px) 20px no-repeat,
+      radial-gradient(circle at 100% 100%,var(--c)) 0 0/36px 36px no-repeat,
+      radial-gradient(circle at 0 100%,var(--c)) 100% 0/36px 36px no-repeat,
+      radial-gradient(circle at 100% 0,var(--c)) 0 100%/36px 36px no-repeat,
+      radial-gradient(circle at 0 0,var(--c)) 100% 100%/36px 36px no-repeat;
+  -webkit-mask:var(--m);mask:var(--m)}
+.glow::before{content:"";position:absolute;left:50%;top:50%;width:1100px;height:1100px;margin:-550px 0 0 -550px;background:conic-gradient(from 0deg,#fff3cf 0,rgba(255,243,207,0) 9%,rgba(255,243,207,0) 91%,#fff3cf 100%);animation:orbit 9s linear infinite}
+}
 
-section{padding:20px 24px max(22px,env(safe-area-inset-bottom))}
-#save{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:14px;background:var(--wine);color:#fff;font-weight:700;font-size:18px;transition:transform .12s}
+.qr{position:absolute;top:26px;right:26px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(217,183,108,.6);background:rgba(18,16,19,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--cream);cursor:pointer}
+.qr svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.id{position:absolute;left:clamp(22px,8.2vw,32px);right:clamp(22px,8.2vw,32px);bottom:30px;display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font:600 clamp(42px,13.8vw,56px)/1 "Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.01em;color:var(--cream)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+.foil{background:linear-gradient(100deg,#f5eee3 0 42%,#efcf85 50%,#f5eee3 58% 100%) 120% 0/260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:foil 7s ease-in-out infinite}
+}
+.role{margin:12px 0 0;display:flex;align-items:center;gap:10px;font-size:15px;line-height:20px;font-weight:600;color:var(--gold-2)}
+.role::before{content:"";flex:none;width:28px;height:1px;background:var(--gold)}
+#save{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:10px;height:56px;border-radius:16px;background:linear-gradient(180deg,#ecd191,#cfa853);color:#1a130a;font-size:17px;font-weight:700;box-shadow:0 12px 28px -12px rgba(217,183,108,.6),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .12s}
+#save svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#save::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.6) 50%,transparent 58%);transform:translateX(-130%);animation:sheen 5s ease-in-out infinite}
 #save:active,nav a:active i{transform:scale(.96)}
-nav{display:flex;justify-content:space-between;gap:8px;margin:20px 0 18px}
-nav a{flex:1;display:grid;justify-items:center;gap:7px;font-size:14px;font-weight:600}
-nav i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--c);transition:transform .12s}
-nav svg{width:30px;height:30px;fill:#fff}
-dl{margin:0;border-top:1px solid var(--soft);padding-top:14px;display:grid;gap:6px;font-size:15px}
-dl a{display:flex;justify-content:space-between;gap:16px;min-height:28px;align-items:center}
-dt{color:var(--mute);flex:none}dd{margin:0;font-weight:600;overflow-wrap:anywhere;text-align:right}
+
+.more{padding:24px 24px max(30px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:26px}
+nav{display:flex;gap:8px}
+nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:#d6ccbf}
+nav i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;border:1px solid rgba(217,183,108,.5);background:var(--panel);transition:transform .12s}
+nav svg{width:23px;height:23px;fill:var(--gold)}
+nav svg.line{fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.quote{margin:0;padding:2px 10px 0;text-align:center;text-wrap:balance;font:italic 500 18px/1.45 "Playfair Display",Georgia,"Times New Roman",serif;color:#eadfce}
+.quote::before{content:"";display:block;width:34px;height:1px;margin:0 auto 14px;background:var(--gold)}
+.info{border-radius:20px;background:var(--panel);border:1px solid var(--line);padding:0 16px}
+.info a{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 0}
+.info a+a{border-top:1px solid #2a252c}
+.info svg{flex:none;width:18px;height:18px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.info svg.go{width:16px;height:16px;stroke:#8f857b;stroke-width:2}
+.info span{flex:1;display:flex;flex-direction:column;gap:1px}
+.info small{font-size:11.5px;color:var(--mute)}
+.info b{font-size:14.5px;font-weight:600;overflow-wrap:anywhere}
+
+/* The QR panel, for showing the card from this phone's screen. */
+dialog{position:fixed;top:0;left:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;border:0;overflow:auto;background:#0b090c;color:var(--cream)}
+dialog:not([open]){display:none}
+dialog[open]{display:grid;place-items:center}
+dialog::backdrop{background:transparent}
+.sheet{width:100%;max-width:320px;display:grid;justify-items:center;gap:6px;text-align:center}
+.qr-name{margin:0;font:600 30px/1.1 "Playfair Display",Georgia,"Times New Roman",serif}
+.qr-role{margin:0 0 14px;font-size:14.5px;font-weight:600;color:var(--gold-2)}
+.qr-code{width:min(100%,264px,42vh);border-radius:22px;overflow:hidden;background:#faf6ef;box-shadow:0 0 0 1.5px rgba(217,183,108,.85),0 0 0 8px rgba(217,183,108,.12)}
+.qr-code svg{display:block;width:100%;height:auto}
+.qr-hint{margin:18px 0 0;font-size:17px;font-weight:600}
+.qr-note{margin:0;font-size:13.5px;color:#b9aea1}
+.qr-url{margin:10px 0 0;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:13px;color:#d6ccbf}
+.qr-close{margin-top:16px;min-width:140px;height:48px;border-radius:14px;border:1px solid rgba(217,183,108,.6);background:transparent;color:var(--cream);font-size:16px;font-weight:600;cursor:pointer}
+
+.r1,.r2,.r3,.r4,.r5{animation:rise .6s cubic-bezier(.2,.7,.2,1) backwards}
+.r2{animation-delay:.06s}.r3{animation-delay:.12s}.r4{animation-delay:.18s}.r5{animation-delay:.24s}
+@keyframes fade{from{opacity:0}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes foil{0%,50%{background-position:120% 0}100%{background-position:-60% 0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes sheen{0%,55%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<header>
-  <svg viewBox="165 250 800 960" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Portrait"><image id="pic" href="IMG_4472.jpeg" width="1066" height="1600"/></svg>
-  <div><h1 id="name">Saleh Ghannmah</h1><p id="role">AI Engineer, Alpha Pro MENA</p></div>
+<header class="hero" id="hero">
+  <div class="pic"><div class="kb"><svg viewBox="215 215 700 1000" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Portrait"><image id="pic" href="IMG_4472.jpeg" width="1066" height="1600"/></svg></div></div>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <button class="qr" id="qr-open" type="button" aria-label="Show QR code" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2"/><path d="M14 14h2.5v2.5H14zM18.5 18.5h2v2h-2zM20.5 14v1.5M14 20.5h1.5"/></svg></button>
+  <div class="id">
+    <div class="r1"><h1 id="name" class="foil">Saleh<br>Ghannmah</h1><p id="role" class="role">AI Engineer · Alpha Pro MENA</p></div>
+    <a id="save" class="r2" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20c.7-3.5 3.2-5.4 6.5-5.4s5.8 1.9 6.5 5.4M19 7.5v6M16 10.5h6"/></svg><span>Save contact</span></a>
+  </div>
 </header>
-<section>
-  <a id="save" href="#">Save my contact</a>
-  <nav id="apps" aria-label="Get in touch"></nav>
-  <dl id="info"></dl>
+<section class="more">
+  <nav id="apps" class="r3" aria-label="Get in touch"></nav>
+  <p id="tagline" class="quote r4" hidden></p>
+  <div id="info" class="info r5"></div>
 </section>
 </main>
+<dialog id="qr" aria-labelledby="qr-name">
+  <div class="sheet">
+    <p id="qr-name" class="qr-name">Saleh Ghannmah</p>
+    <p id="qr-role" class="qr-role">AI Engineer · Alpha Pro MENA</p>
+    <!-- This code opens https://salehmax925-max.github.io/card/ and nothing else: if the address ever changes, it needs a new code. -->
+    <div class="qr-code"><svg viewBox="-4 -4 37 37" shape-rendering="crispEdges" role="img" aria-label="QR code that opens this card"><rect x="-4" y="-4" width="37" height="37" fill="#faf6ef"/><path fill="#17141a" d="M0 0h7v1h-7zM9 0h1v1h-1zM11 0h1v1h-1zM14 0h1v1h-1zM16 0h2v1h-2zM19 0h2v1h-2zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h3v1h-3zM15 1h2v1h-2zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM15 2h1v1h-1zM18 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM13 3h3v1h-3zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h2v1h-2zM11 4h1v1h-1zM16 4h5v1h-5zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h3v1h-3zM12 5h1v1h-1zM14 5h4v1h-4zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM18 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM22 8h5v1h-5zM0 9h2v1h-2zM5 9h1v1h-1zM7 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM18 9h7v1h-7zM28 9h1v1h-1zM1 10h3v1h-3zM5 10h2v1h-2zM9 10h1v1h-1zM11 10h7v1h-7zM20 10h5v1h-5zM2 11h1v1h-1zM10 11h2v1h-2zM14 11h1v1h-1zM16 11h1v1h-1zM20 11h2v1h-2zM23 11h3v1h-3zM27 11h1v1h-1zM0 12h4v1h-4zM6 12h1v1h-1zM11 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM25 12h2v1h-2zM0 13h1v1h-1zM2 13h3v1h-3zM9 13h2v1h-2zM12 13h2v1h-2zM17 13h3v1h-3zM21 13h4v1h-4zM28 13h1v1h-1zM0 14h1v1h-1zM2 14h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM12 14h5v1h-5zM18 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h3v1h-3zM0 15h5v1h-5zM8 15h2v1h-2zM12 15h2v1h-2zM16 15h1v1h-1zM20 15h1v1h-1zM23 15h1v1h-1zM27 15h1v1h-1zM1 16h1v1h-1zM3 16h2v1h-2zM6 16h1v1h-1zM10 16h2v1h-2zM14 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM25 16h2v1h-2zM0 17h5v1h-5zM9 17h4v1h-4zM16 17h1v1h-1zM19 17h1v1h-1zM21 17h4v1h-4zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM5 18h2v1h-2zM15 18h2v1h-2zM21 18h1v1h-1zM23 18h2v1h-2zM26 18h1v1h-1zM0 19h1v1h-1zM2 19h3v1h-3zM10 19h1v1h-1zM12 19h1v1h-1zM14 19h2v1h-2zM18 19h2v1h-2zM24 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM5 20h3v1h-3zM11 20h1v1h-1zM17 20h1v1h-1zM20 20h5v1h-5zM26 20h3v1h-3zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h3v1h-3zM16 21h5v1h-5zM24 21h5v1h-5zM0 22h7v1h-7zM9 22h1v1h-1zM11 22h1v1h-1zM13 22h3v1h-3zM18 22h3v1h-3zM22 22h1v1h-1zM24 22h3v1h-3zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h4v1h-4zM13 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM12 25h2v1h-2zM19 25h1v1h-1zM25 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM15 26h1v1h-1zM20 26h1v1h-1zM22 26h6v1h-6zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM12 27h2v1h-2zM19 27h5v1h-5zM25 27h1v1h-1zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h3v1h-3zM15 28h1v1h-1zM17 28h1v1h-1zM21 28h1v1h-1zM24 28h3v1h-3z"/></svg></div>
+    <p class="qr-hint">Scan to open my card</p>
+    <p class="qr-note">Point any phone camera at the code.</p>
+    <p class="qr-url">salehmax925-max.github.io/card</p>
+    <button class="qr-close" id="qr-close" type="button">Close</button>
+  </div>
+</dialog>
 <!-- Brand icons: Font Awesome Free 6.7.2 by @fontawesome, https://fontawesome.com/license/free (CC BY 4.0) -->
 <script>
 {
@@ -79,32 +168,40 @@ const $ = id => document.getElementById(id);
 const digits = s => s.replace(/[^\d+]/g, "");
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 
-$("name").textContent = `${me.first} ${me.last}`;
-$("role").textContent = [me.title, me.company].filter(Boolean).join(", ");
+const full = [me.first, me.last].filter(Boolean).join(" "), role = [me.title, me.company].filter(Boolean).join(" · ");
+$("name").textContent = "";
+$("name").append(...(me.first && me.last ? [me.first, el("br"), me.last] : [full]));
+$("role").textContent = $("qr-role").textContent = role;
+$("role").hidden = $("qr-role").hidden = !role;
+$("qr-name").textContent = full;
+$("tagline").textContent = me.tagline;
+$("tagline").hidden = !me.tagline;
 
 const icons = {
   whatsapp:  ["0 0 448 512", "M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"],
   linkedin:  ["0 0 448 512", "M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"],
   instagram: ["0 0 448 512", "M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"],
-  phone:     ["0 0 24 24", "M7 3h3l1.7 4.4-2.1 1.6a12.5 12.5 0 0 0 5.4 5.4l1.6-2.1L21 14v3a3 3 0 0 1-3.2 3A16.2 16.2 0 0 1 4 6.2A3 3 0 0 1 7 3z"]
+  phone:     ["0 0 24 24", "M7 3h3l1.7 4.4-2.1 1.6a12.5 12.5 0 0 0 5.4 5.4l1.6-2.1L21 14v3a3 3 0 0 1-3.2 3A16.2 16.2 0 0 1 4 6.2A3 3 0 0 1 7 3z"],
+  mail:      ["0 0 24 24", "M5.5 5h13A2.5 2.5 0 0 1 21 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5v-9A2.5 2.5 0 0 1 5.5 5zM3.5 7l8.5 6.5L20.5 7"],
+  go:        ["0 0 24 24", "M9 5l7 7-7 7"]
 };
-const svg = ([box, d]) => {
+const svg = ([box, d], cls) => {
   const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg"), p = document.createElementNS(ns, "path");
-  s.setAttribute("viewBox", box); s.setAttribute("aria-hidden", "true"); p.setAttribute("d", d); s.append(p); return s;
+  s.setAttribute("viewBox", box); s.setAttribute("aria-hidden", "true"); if (cls) s.setAttribute("class", cls);
+  p.setAttribute("d", d); s.append(p); return s;
 };
 const apps = [
-  [me.whatsapp,  "WhatsApp",  "https://wa.me/" + me.whatsapp.replace(/\D/g, ""), icons.whatsapp,  "#25d366"],
-  [me.mobile,    "Call",      "tel:" + digits(me.mobile),                        icons.phone,     "#1b191c"],
-  [me.linkedin,  "LinkedIn",  me.linkedin,                                       icons.linkedin,  "#0a66c2"],
-  [me.instagram, "Instagram", me.instagram,                                      icons.instagram, "#d62976"]
+  [me.whatsapp,  "WhatsApp",  "https://wa.me/" + me.whatsapp.replace(/\D/g, ""), icons.whatsapp],
+  [me.mobile,    "Call",      "tel:" + digits(me.mobile),                        icons.phone, "line"],
+  [me.linkedin,  "LinkedIn",  me.linkedin,                                       icons.linkedin],
+  [me.instagram, "Instagram", me.instagram,                                      icons.instagram]
 ];
-for (const [on, label, href, icon, color] of apps) {
-  if (!on) continue;
-  const i = el("i", {}, svg(icon)); i.style.setProperty("--c", color);
-  $("apps").append(el("a", { href }, i, label));
-}
-for (const [on, label, href] of [[me.mobile, "Mobile", "tel:" + digits(me.mobile)], [me.email, "Work email", "mailto:" + me.email], [me.personal, "Personal email", "mailto:" + me.personal]])
-  if (on) $("info").append(el("a", { href }, el("dt", { textContent: label }), el("dd", { textContent: on })));
+for (const [on, label, href, icon, cls] of apps)
+  if (on) $("apps").append(el("a", { href }, el("i", {}, svg(icon, cls)), label));
+for (const [on, label, href, icon] of [[me.mobile, "Mobile", "tel:" + digits(me.mobile), icons.phone], [me.email, "Work email", "mailto:" + me.email, icons.mail], [me.personal, "Personal email", "mailto:" + me.personal, icons.mail]])
+  if (on) $("info").append(el("a", { href }, svg(icon), el("span", {}, el("small", { textContent: label }), el("b", { textContent: on })), svg(icons.go, "go")));
+$("apps").hidden = !$("apps").children.length;
+$("info").hidden = !$("info").children.length;
 
 /* The contact file is built from the block at the top, so it is always up to date. */
 const esc = s => s.replace(/([\\,;])/g, "\\$1");
@@ -138,6 +235,12 @@ img.onload = () => {
   } catch (e) {}
 };
 img.src = me.photo;
+
+/* The QR panel opens from the round button on the photo. */
+const qr = $("qr"), shut = () => qr.close ? qr.close() : qr.removeAttribute("open");
+$("qr-open").onclick = () => qr.showModal ? qr.showModal() : qr.setAttribute("open", "");
+$("qr-close").onclick = shut;
+qr.onclick = e => { if (e.target === qr) shut(); };
 }
 </script>
 </body>
